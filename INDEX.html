@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shubhashree R | Portfolio</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            scroll-behavior: smooth;
+        }
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #0d6efd;
+        }
+        .skill-card {
+            transition: 0.3s ease-in-out;
+        }
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+        .navbar {
+            background: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-light shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Shubhashree R</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse text-center" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#hero">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section id="hero" class="py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                
+                <div class="col-md-6 text-center mb-4">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.mI_Z5taCL6N1GMcrIHbLuAHaEJ?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3" class="profile-img" alt="Profile Image">
+                </div>
+
+                <div class="col-md-6 text-center text-md-start">
+                    <h1 class="fw-bold display-5">Shubhashree R</h1>
+                    <p class="mt-3 lead">
+                        Passionate Engineering Student skilled in modern technologies,  
+                        specializing in software development, embedded systems, and IoT-based solutions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">About Me</h2>
+            <p class="lead text-center">
+                I am an enthusiastic engineering student with a strong interest in developing real-world solutions 
+                using modern technologies. My academic journey has enabled me to build a solid foundation in 
+                programming, embedded systems, and IoT-driven applications. I enjoy solving complex problems and 
+                transforming conceptual ideas into functional prototypes. My experience includes working with 
+                industry-relevant tools, collaborating with teams on technical projects, and continuously learning 
+                from hands-on experimentation. I am particularly driven by the desire to create impactful 
+                innovations that enhance automation, efficiency, and user experience. With a strong adaptability to 
+                new tools and technologies, I aim to contribute to a forward-thinking organization where I can apply 
+                my technical skills and grow professionally. My passion for learning, combined with a structured 
+                engineering mindset, makes me confident in tackling challenges and delivering meaningful outcomes.
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-5">My Skills</h2>
+
+            <div class="row g-4">
+
+                <!-- Skill Cards -->
+                <div class="col-md-4">
+                    <div class="card skill-card shadow-sm p-3 text-center">
+                        <h5 class="fw-bold">Python</h5>
+                        <p>Experienced in writing clean, efficient Python programs and automation scripts.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card shadow-sm p-3 text-center">
+                        <h5 class="fw-bold">C++</h5>
+                        <p>Strong understanding of object-oriented programming and data structures using C++.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card shadow-sm p-3 text-center">
+                        <h5 class="fw-bold">C</h5>
+                        <p>Proficient in embedded C programming and hardware-level problem solving.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card shadow-sm p-3 text-center">
+                        <h5 class="fw-bold">IoT</h5>
+                        <p>Hands-on experience in IoT circuits, sensors, microcontrollers, and cloud integration.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card shadow-sm p-3 text-center">
+                        <h5 class="fw-bold">Machine Learning</h5>
+                        <p>Knowledge of ML models, data preprocessing, and performance evaluation.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card skill-card shadow-sm p-3 text-center">
+                        <h5 class="fw-bold">Verilog</h5>
+                        <p>Understanding of HDL coding for digital system design and FPGA-based applications.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CERTIFICATIONS SECTION ================= -->
+    <section id="certifications" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">Certifications & Recognitions</h2>
+
+            <div class="row justify-content-center g-4">
+
+                <div class="col-md-6">
+                    <div class="p-4 shadow-sm bg-white rounded">
+                        <h5 class="fw-bold">AWS Cloud Practitioner</h5>
+                        <p>
+                            Certified in foundational cloud concepts and AWS technology ecosystem.  
+                            Demonstrated skills in cloud security, global infrastructure, and service management.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="p-4 shadow-sm bg-white rounded">
+                        <h5 class="fw-bold">Google Certified Python</h5>
+                        <p>
+                            Completed Google's Python specialization with strong emphasis on coding best practices.  
+                            Gained hands-on experience in automation, debugging, and real-world Python projects.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="fw-bold text-center mb-4">Contact Me</h2>
+
+            <div class="row g-4">
+                
+                <!-- Address -->
+                <div class="col-md-6">
+                    <div class="p-4 shadow-sm rounded bg-light h-100">
+                        <h5 class="fw-bold mb-3">Address</h5>
+                        <p>
+                            #Your House Number,<br>
+                            Your Street Name,<br>
+                            Your City, State, PIN Code<br>
+                            India
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-md-6">
+                    <div class="p-4 shadow-sm rounded bg-light h-100">
+                        <h5 class="fw-bold mb-3">Send a Message</h5>
+                        <form>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-3">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+                            </div>
+                            <button class="btn btn-primary w-100">Submit</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
